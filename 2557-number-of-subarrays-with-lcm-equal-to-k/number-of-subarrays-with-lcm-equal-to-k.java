@@ -6,7 +6,7 @@ class Solution {
             int pd=nums[i];
             if(pd==k)c++;
             for(int j=i+1;j<n;j++){
-                if(nums[j]>k)break;
+                if(nums[j]>k || k%nums[j]!=0 )break;
                 int lcm=lcm(pd,nums[j]);
                 if(lcm==k){
                     c++;
